@@ -31,7 +31,7 @@ Per qualsiasi domanda o richiesta relativa alla privacy, è possibile contattare
 
 ## 🇬🇧 English
 
-This Privacy Policy describes how CFTC-COT-READR-SIGNAL-TRADING ("the Application"), developed by Niccoli Fabio, handles user information.
+This Privacy Policy describes how CFTC-COT-READER-SIGNAL-TRADING ("the Application"), developed by Niccoli Fabio, handles user information.
 
 ### 1. Data Collected and Purpose of Processing
 The Application does not require account registration and does not collect personal contact details, location, photos, or personal files during use. However, for the technical operation of the service, the following information is processed:
